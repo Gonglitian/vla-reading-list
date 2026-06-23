@@ -1,6 +1,8 @@
 # VLA Reading List
 
-A curated, minimal reading list for understanding Vision-Language-Action (VLA) models, with a focus on the dual architecture paradigm: a pretrained Vision-Language Model (VLM) backbone paired with a separate Action Expert (diffusion / flow matching / DiT).
+A **minimal** reading list for getting started with Vision-Language-Action (VLA) models, with a focus on the dual architecture paradigm: a pretrained Vision-Language Model (VLM) backbone paired with a separate Action Expert (diffusion / flow matching / DiT).
+
+> This list is deliberately short — just enough to understand the core ideas. For a comprehensive survey of the field, see [Awesome-VLA-Papers](https://github.com/Psi-Robot/Awesome-VLA-Papers) and [Awesome-VLA](https://github.com/yueen-ma/awesome-vla).
 
 ---
 
