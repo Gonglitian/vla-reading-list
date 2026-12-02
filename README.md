@@ -85,6 +85,7 @@ If this list helps your research, please cite the original papers listed above. 
 
 - [Awesome-VLA-Papers](https://github.com/Psi-Robot/Awesome-VLA-Papers) — from *A Survey on VLA Models: An Action Tokenization Perspective*
 - [Awesome-VLA](https://github.com/yueen-ma/awesome-vla) — from *A Survey on VLA Models for Embodied AI*
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — bilingual reference for VLA models, robotics software, datasets and benchmarks
 - [Awesome-Physical-AI](https://github.com/keon/awesome-physical-ai) — broader Physical AI papers
 
 ## License
